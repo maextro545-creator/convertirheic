@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertir HEIC a JPEG — Conversor Gratuito Online</title>
+    <meta name="description" content="Convierte archivos HEIC a JPEG de forma gratuita, rápida y segura. 100% en tu navegador, sin subir archivos a servidores.">
+    <meta name="keywords" content="heic, jpeg, convertir, conversor, fotos, iPhone, Apple, gratis, online">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-DVLVv1v0.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-COL0Nyrs.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">⚡</div>
+                <div class="logo-text">
+                    <span class="logo-name">ConvertirHEIC</span>
+                    <span class="logo-tagline">HEIC → JPEG</span>
+                </div>
+            </div>
+            <div class="header-badge">
+                <span class="badge-dot"></span>
+                100% Privado — Sin servidores
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h1 class="hero-title">
+                    Convierte <span class="gradient-text">HEIC a JPEG</span><br>
+                    en segundos
+                </h1>
+                <p class="hero-subtitle">
+                    Arrastra tus fotos de iPhone y conviértelas al instante. 
+                    Todo se procesa en tu navegador — tus fotos nunca salen de tu dispositivo.
+                </p>
+            </section>
+
+            <section class="converter-card">
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-zone-content" id="dropContent">
+                        <div class="drop-icon">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="17 8 12 3 7 8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                        </div>
+                        <h2 class="drop-title">Arrastra tus archivos HEIC aquí</h2>
+                        <p class="drop-subtitle">o haz clic para seleccionar archivos</p>
+                        <div class="drop-formats">
+                            <span class="format-badge">.HEIC</span>
+                            <span class="format-badge">.HEIF</span>
+                        </div>
+                    </div>
+                    <input type="file" id="fileInput" multiple accept=".heic,.heif,image/heic,image/heif" hidden>
+                </div>
+
+                <div class="settings-bar">
+                    <div class="setting-item">
+                        <label for="qualitySlider" class="setting-label">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                            Calidad JPEG
+                        </label>
+                        <div class="slider-group">
+                            <input type="range" id="qualitySlider" min="50" max="100" value="92" class="quality-slider">
+                            <span class="quality-value" id="qualityValue">92%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="file-list-section" id="fileListSection" style="display: none;">
+                    <div class="file-list-header">
+                        <span class="file-count" id="fileCount">0 archivos</span>
+                        <button class="clear-btn" id="clearBtn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Limpiar todo
+                        </button>
+                    </div>
+                    <div class="file-list" id="fileList"></div>
+                </div>
+
+                <div class="progress-section" id="progressSection" style="display: none;">
+                    <div class="progress-info">
+                        <span class="progress-text" id="progressText">Convirtiendo...</span>
+                        <span class="progress-percent" id="progressPercent">0%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+
+                <button class="convert-btn" id="convertBtn" disabled>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                    <span>Convertir a JPEG</span>
+                </button>
+
+                <div class="results-section" id="resultsSection" style="display: none;">
+                    <div class="results-header">
+                        <div class="results-icon">✅</div>
+                        <div class="results-info">
+                            <h3 class="results-title" id="resultsTitle">¡Conversión completada!</h3>
+                            <p class="results-subtitle" id="resultsSubtitle">Tus archivos están listos para descargar</p>
+                        </div>
+                    </div>
+                    <div class="results-previews" id="resultsPreviews"></div>
+                    <button class="download-all-btn" id="downloadAllBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        Descargar todos los archivos
+                    </button>
+                </div>
+            </section>
+
+            <section class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>100% Privado</h3>
+                    <p>Tus fotos se procesan localmente en tu navegador. Nada se sube a ningún servidor.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Ultra Rápido</h3>
+                    <p>Conversión instantánea usando la potencia de tu dispositivo. Sin esperas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Funciona en Todo</h3>
+                    <p>Compatible con PC, Mac, tablet y móvil. Solo necesitas un navegador.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🆓</div>
+                    <h3>Gratis y Sin Límites</h3>
+                    <p>Convierte todos los archivos que necesites. Sin registro, sin marcas de agua.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Hecho con ⚡ — Tus fotos nunca salen de tu dispositivo</p>
+        </div>
+    </footer>
+
+</body>
+</html>
